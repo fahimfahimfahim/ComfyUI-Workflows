@@ -1,7 +1,7 @@
 {
   "6": {
     "inputs": {
-      "text": "",
+      "text": "%%PROMPT%%",
       "clip": [
         "189",
         0
